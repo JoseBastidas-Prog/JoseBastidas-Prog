@@ -1,5 +1,15 @@
-## Hi there 👋
+## Hey There 👋. Welcome!
 
+
+I'm José Bastidas.
+
+A Fullstack Developer with a passion for transforming ideas into usable, scalable and efficient software and products.
+
+Chances are that when you're reading this i'm working on something or trying new tech or programming language.
+
+My go to prefered Stack is Angular, Tailwind, Typescript, Java and Go. I also like to use AI for improved productivity while maintaing control of what it does and always understanding how the project works.
+
+Since you're here, why don't you take a look to my repos or my Portfolio? You may find something you look in there :)
 <!--
 **JoseBastidas-Prog/JoseBastidas-Prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
